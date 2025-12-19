@@ -48,5 +48,6 @@ All numerical simulations and figures in the manuscript can be reproduced using 
 
 ## 📧 Contact
 
-For questions or further information, please contact:  
+For questions or further information, please contact:
+**Fátima E. Cruziniani** — fatimaeliscruziniani@gmail.com
 **Enrique C. Gabrick** — ecgabrick@gmail.com
